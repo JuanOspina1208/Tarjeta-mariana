@@ -1,6 +1,6 @@
 export const c = {
   colores: { fondo: '#f8f5f1', rosa: '#c8929c', dorado: '#b39668', texto: '#3d2b27' },
-  musica: '/public/musica.mp3',
+  musica: '/musica.mp3',
   flores: '/img/flores.png',
   silueta: '/img/silueta.png',
 
@@ -29,11 +29,11 @@ export const c = {
   },
 
   carta: {
-  titulo: 'Celsio y asociados',
-  subtitulo: 'Crónicas de sociedad',
-  texto: 'Querido lector:\n\nMariana celebra sus quince años.\n\nPrepárense para una gran noche.',
-  imagen: '/img/celsio-10.png',
-},
+    titulo: 'Celsio y asociados',
+    subtitulo: 'Crónicas de sociedad',
+    texto: 'Querido lector:\n\nMariana celebra sus quince años.\n\nPrepárense para una gran noche.',
+    imagen: '/img/celsio-10.png',
+  },
   nombre: 'Mariana',
   apellidos: 'Apellido Apellido',
   evento: 'Mis XV',
@@ -47,7 +47,7 @@ export const c = {
     final: '/img/celsio-14.png',
   },
 
-  fecha: '2027-01-23T17:00:00-05:00', // usada por el contador
+  fecha: '2027-01-23T19:30:00-05:00', // usada por el contador
   dia: 'Sábado',
   fechaTexto: '23 de enero',
   lugares: [
@@ -56,7 +56,9 @@ export const c = {
   vestimenta: 'Todos los invitados de negro formal.',
   regalo: 'Tu compañía es el mejor regalo. Si deseas tener un detalle:',
   regaloTipo: 'Lluvia de sobres',
-  cancion: { texto: '¿Qué canción no puede faltar?', url: 'https://wa.me/570000000000?text=Mi%20canción%20es:' },
-  confirmar: { texto: 'Será un honor contar contigo.', url: 'https://wa.me/570000000000?text=Confirmo%20mi%20asistencia' },
+  confirmar: {
+    texto: 'Será un honor contar contigo.',
+    url: 'https://wa.me/573115693591?text=' + encodeURIComponent('¡Hola! Confirmo mi asistencia a los XV de Mariana. Mi nombre es: '),
+  },
   despedida: 'Te esperamos junto al tio celsio',
 }
