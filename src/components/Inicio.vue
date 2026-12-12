@@ -10,41 +10,44 @@ const ocultar = (e) => (e.target.style.display = 'none')
 
 <template>
   <div class="inicio" :style="medidas">
-    <img class="ramo" :src="c.flores" alt="" @error="ocultar" />
-    <span class="esquina"></span>
     <img class="perfil" :src="c.silueta" alt="" @error="ocultar" />
 
     <h1 class="titulo">{{ i.titulo }}</h1>
-    <h3 class="subtitulo">{{ i.subtitulo }}</h3>
-    <p><em>{{ i.saludo }}</em></p>
-    <p>{{ i.anuncio }}</p>
+    <h2 class="subtitulo">{{ i.subtitulo }}</h2>
 
-    <div class="ovalo">
-      <h1 class="nombre">{{ i.nombre }}</h1>
-      <h3>{{ i.apellidos }}</h3>
-      <h3>{{ i.evento }}</h3>
+    <div class="carta">
+      <p>{{ i.saludo }}</p>
+      <p>{{ i.anuncio }}</p>
+      <p>{{ i.historia }}</p>
+      <p>{{ i.cierre }}</p>
     </div>
 
-    <p>{{ i.historia }}</p>
+    <h2 class="nombre">{{ i.nombre }}</h2>
+    <p class="apellidos">{{ i.apellidos }} · {{ i.evento }}</p>
+
     <a class="boton" :href="c.confirmar.url" target="_blank" rel="noopener">{{ i.boton }}</a>
   </div>
 </template>
 
 <style scoped>
-@import url('https://fonts.googleapis.com/css2?family=Crimson+Text:ital@0;1&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500&family=Fondamento&family=Pinyon+Script&display=swap');
 
 .inicio {
-  position: relative; display: flex; flex-direction: column; align-items: center;
-  gap: var(--t-espacio); padding: 48px 24px; font-family: 'Crimson Text', serif; font-style: normal;
+  display: flex; flex-direction: column; align-items: center;
+  gap: var(--t-espacio); padding: 40px 36px; color: #1d1715; font-style: normal;
 }
-.inicio > :not(.ramo, .esquina) { position: relative; z-index: 1; }
-p { max-width: none; font-size: var(--t-texto); line-height: 1.4; }
-h3 { font-family: 'Crimson Text', serif; font-size: 1.15rem; letter-spacing: 1px; }
-.titulo { font-size: var(--t-titulo); }
-.subtitulo { width: 90%; padding: 4px; border-block: 1px solid var(--dorado); font-size: var(--t-subtitulo); }
-.perfil { width: var(--t-silueta); aspect-ratio: 1; object-fit: cover; border: 4px double var(--texto); border-radius: 50%; }
-.ovalo { width: 100%; padding: 32px 16px; border: 3px double var(--dorado); border-radius: 50%; color: #5a2e35; }
-.nombre { font-size: var(--t-nombre); }
-.ramo { position: absolute; top: 0; left: -30px; width: var(--t-flores); }
-.esquina { position: absolute; top: 16px; right: 16px; width: 100px; height: 140px; border-top: 2px solid var(--dorado); border-right: 2px solid var(--dorado); }
+.perfil { width: var(--t-silueta); aspect-ratio: 1; object-fit: cover; border-radius: 50%; }
+.titulo { font: var(--t-titulo)/1.2 'Pinyon Script', cursive; }
+.subtitulo {
+  width: 100%; padding: 8px 0; border-block: 1px solid #8a827a; color: inherit;
+  font: 500 var(--t-subtitulo) 'Cormorant Garamond', serif;
+  letter-spacing: 6px; text-transform: uppercase;
+}
+.carta { display: grid; gap: 22px; width: 100%; text-align: justify; }
+p { max-width: none; font: var(--t-texto)/1.55 'Fondamento', cursive; }
+.nombre {
+  margin-top: 16px; color: #5a2e35; text-transform: none; letter-spacing: 0;
+  font: var(--t-nombre)/1.1 'Pinyon Script', cursive;
+}
+.apellidos { letter-spacing: 2px; text-transform: uppercase; }
 </style>

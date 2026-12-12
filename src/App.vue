@@ -29,10 +29,6 @@ const ocultar = (e) => (e.target.style.display = 'none')
 
     <section>
       <Musica :src="c.musica" />
-      <div class="marco">
-        <h1>{{ c.nombre }}</h1>
-        <h3>{{ c.apellidos }}</h3>
-      </div>
       <h2>{{ c.evento }}</h2>
       <p>{{ c.historia }}</p>
     </section>
@@ -117,7 +113,6 @@ p { white-space: pre-line; max-width: 32ch; }
   width: 100%; display: grid; justify-items: center; gap: 14px; padding: 44px 24px;
   border: 1px solid var(--dorado); outline: 1px solid var(--dorado); outline-offset: -9px;
 }
-.marco { border-radius: 50% / 18%; padding-block: 64px; }
 article { background: #fffc; box-shadow: 0 12px 30px #5a32321a; }
 .icono { font-size: 3rem; }
 

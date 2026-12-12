@@ -34,8 +34,6 @@ export const c = {
     texto: 'Querido lector:\n\nMariana celebra sus quince años.\n\nPrepárense para una gran noche.',
     imagen: '/img/celsio-10.png',
   },
-  nombre: 'Mariana',
-  apellidos: 'Apellido Apellido',
   evento: 'Mis XV',
   historia: 'Comienza una nueva etapa y quiero celebrarla contigo.',
   frase: 'Ayer una niña soñadora...\nHoy una joven llena de luz.',
