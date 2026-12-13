@@ -181,16 +181,17 @@ main {
   main { margin: 12px; }
 }
 /* Marco antiguo dorado: recuadros */
+/* Marco antiguo dorado: recuadros */
 main .marco, main article {
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 18px;
+  gap: 24px;
   width: 100%;
-  margin: 16px 0;
-  padding: 28px 8px;
-  border: 40px solid transparent;
-  border-image: url('/img/marcoNuevo.png') 80 / 40px stretch;
+  margin: 22px 0;
+  padding: 40px 18px;
+  border: 48px solid transparent;
+  border-image: url('/img/marcoNuevo.png') 80 / 48px stretch;
   border-radius: 0;
   outline: 0;
   background: transparent;
