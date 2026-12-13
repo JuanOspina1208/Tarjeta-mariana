@@ -12,7 +12,6 @@ export const c = {
     anuncio: 'Tengo el placer de anunciar que el diamante de la temporada cumplirá sus quince primaveras.',
     nombre: 'Mariana',
     apellidos: 'Ospina Vincos',
-    evento: 'Mis XV',
     historia: 'Sí, estimada sociedad, ha llegado el momento de celebrar a una joven cuya gracia y dulzura han iluminado cada salón; hoy marca el florecer de sus quince primaveras. Esta velada promete ser el acontecimiento más comentado del año, donde los sueños de la niñez se despiden con elegancia y una nueva historia comienza a escribirse.',
     boton: 'Confirmar asistencia',
 
@@ -29,9 +28,9 @@ export const c = {
   },
 
   carta: {
-    titulo: 'Celsio y asociados',
-    subtitulo: 'Crónicas de sociedad',
-    texto: 'Querido lector:\n\nMariana celebra sus quince años.\n\nPrepárense para una gran noche.',
+    titulo: 'Mis xv',
+    subtitulo: 'Quince primaveras han tejido con delicadeza la historia de una niña soñadora que hoy se transforma en una joven llena de luz. Entre recuerdos de risas inocentes y abrazos eternos, comienza una nueva etapa donde la ilusión y la esperanza marcan el rumbo de su camino. Esta noche no solo celebramos el paso del tiempo, sino el florecer de un corazón noble que está listo para brillar con gracia ante todos aquellos que han sido parte de su historia.',
+    texto: '\n\nMariana celebra sus quince años.\n\nQueridos y distinguidos invitados:Con inmensa gratitud, y de la mano de mis padres, Marcela Vincos Palacios y Jonh Fredy Ospina Gutiérrez, les extiendo esta invitación a la velada más esperada de la temporada.\n Gracias por honrarme con su presencia en este día tan significativo.',
     imagen: '/img/celsio-10.png',
   },
   evento: 'Mis XV',
@@ -51,12 +50,11 @@ export const c = {
   lugares: [
     { titulo: 'Recepción', hora: '7:30 PM', sitio: 'Hotel Hábitat Campestre', mapa: 'https://maps.app.goo.gl/Aqqi5bmEACbjmrKL7?g_st=aw' },
   ],
-  vestimenta: 'Todos los invitados de negro formal.',
-  regalo: 'Tu compañía es el mejor regalo. Si deseas tener un detalle:',
-  regaloTipo: 'Lluvia de sobres',
+  vestimenta: 'Para estar a la altura de tan magnánimo evento, la anfitriona exige su más impecable gala en color negro absoluto, pues la noche pertenece a la elegancia oscura.',
+  regalo: 'Su compañía es el tesoro más valioso de esta noche. Para quienes deseen sumarse con un obsequio que me acompañe en este nuevo comienzo, será bienvenido tanto un detalle pensado con cariño como un sobre que ayude a dar vida a mis próximos proyectos.',
   confirmar: {
     texto: 'Será un honor contar contigo.',
     url: 'https://wa.me/573115693591?text=' + encodeURIComponent('¡Hola! Confirmo mi asistencia a los XV de Mariana. Mi nombre es: '),
   },
-  despedida: 'Te esperamos junto al tio celsio',
+  despedida: 'Te esperamos',
 }

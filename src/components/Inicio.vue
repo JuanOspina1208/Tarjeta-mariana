@@ -25,7 +25,6 @@ const ocultar = (e) => (e.target.style.display = 'none')
     <h2 class="nombre">{{ i.nombre }}</h2>
     <p class="apellidos">{{ i.apellidos }} · {{ i.evento }}</p>
 
-    <a class="boton" :href="c.confirmar.url" target="_blank" rel="noopener">{{ i.boton }}</a>
   </div>
 </template>
 

@@ -66,7 +66,7 @@ const ocultar = (e) => (e.target.style.display = 'none')
     </section>
 
     <section>
-      <span class="icono">💌</span>
+      <img class="icono-vestimenta" src="/img/imagenInvitacion.png" alt="Lluvia de sobres" />
       <p>{{ c.regalo }}</p>
       <h1 class="rosa">{{ c.regaloTipo }}</h1>
       <div class="par">
