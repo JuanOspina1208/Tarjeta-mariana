@@ -97,7 +97,7 @@ const ocultar = (e) => (e.target.style.display = 'none')
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Alegreya:ital@1&family=Cinzel&family=Pinyon+Script&display=swap');
 
-- { box-sizing: border-box; margin: 0; }
+* { box-sizing: border-box; margin: 0; }
 body { background: #e9dfda; }
 main {
   max-width: 430px; margin: auto; overflow: hidden;
