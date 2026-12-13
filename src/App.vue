@@ -22,27 +22,29 @@ const ocultar = (e) => (e.target.style.display = 'none')
       <Foto v-if="c.carta.imagen" :src="c.carta.imagen" />
       <img class="flor izq" :src="c.inicio.imagen" alt="" @error="ocultar" />
       <img class="silueta" :src="c.silueta" alt="" @error="ocultar" />
-      <img class="abeja" src="/img/abeja transparente.png" alt="Abeja" @error="ocultar" />
       <h1>{{ c.carta.titulo }}</h1>
       <h3 class="lineas">{{ c.carta.subtitulo }}</h3>
       <p>{{ c.carta.texto }}</p>
+      <img class="abeja-separador" src="/img/abeja transparente.png" alt="" @error="ocultar" />
     </section>
 
     <section>
       <Musica :src="c.musica" />
       <h2>{{ c.evento }}</h2>
       <p>{{ c.historia }}</p>
+      <img class="abeja-separador" src="/img/abeja transparente.png" alt="" @error="ocultar" />
     </section>
 
     <section>
       <div class="marco">
-      <img
-        src="/img/Recuadro.jpeg"
-        alt="Fotos de Mariana"
-        style="display: block; width: 100%; height: auto"
-      />
+        <img
+          src="/img/Recuadro.jpeg"
+          alt="Fotos de Mariana"
+          style="display: block; width: 100%; height: auto"
+        />
       </div>
       <p>{{ c.frase }}</p>
+      <img class="abeja-separador" src="/img/abeja transparente.png" alt="" @error="ocultar" />
     </section>
 
     <section>
@@ -59,6 +61,7 @@ const ocultar = (e) => (e.target.style.display = 'none')
         <a class="boton" :href="l.mapa" target="_blank" rel="noopener">Ver ubicación</a>
       </article>
       <Cuenta :fecha="c.fecha" />
+      <img class="abeja-separador" src="/img/abeja transparente.png" alt="" @error="ocultar" />
     </section>
 
     <section>
@@ -67,6 +70,7 @@ const ocultar = (e) => (e.target.style.display = 'none')
         <h1 class="rosa">Código de vestimenta</h1>
         <p>{{ c.vestimenta }}</p>
       </div>
+      <img class="abeja-separador" src="/img/abeja transparente.png" alt="" @error="ocultar" />
     </section>
 
     <section>
@@ -77,6 +81,7 @@ const ocultar = (e) => (e.target.style.display = 'none')
       <div class="par">
         <Foto v-for="f in c.fotos.par2" :key="f" :src="f" />
       </div>
+      <img class="abeja-separador" src="/img/abeja transparente.png" alt="" @error="ocultar" />
     </section>
 
     <section>
@@ -92,7 +97,7 @@ const ocultar = (e) => (e.target.style.display = 'none')
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Alegreya:ital@1&family=Cinzel&family=Pinyon+Script&display=swap');
 
-* { box-sizing: border-box; margin: 0; }
+- { box-sizing: border-box; margin: 0; }
 body { background: #e9dfda; }
 main {
   max-width: 430px; margin: auto; overflow: hidden;
@@ -103,15 +108,25 @@ main {
 section { position: relative; display: grid; grid-template-columns: minmax(0, 1fr); justify-items: center; gap: 20px; padding: 60px 30px; }
 section:not(:last-child)::after { content: '— ❦ —'; color: var(--dorado); margin-top: 16px; }
 section > :not(.flor) { position: relative; z-index: 1; }
+
 .abeja {
   position: absolute;
-  top: -1220px;       /* Más cerca del borde superior de esa sección */
-  right: -120px;     /* Alineada hacia la derecha, a la altura de la flecha */
-  width: 68px;     /* Ajusta el tamaño a tu gusto */
+  top: 42px;
+  right: 28px;
+  width: 68px;
   height: auto;
   pointer-events: none;
   z-index: 2;
 }
+
+.abeja-separador {
+  display: block;
+  width: 42px;
+  height: auto;
+  margin-top: -10px;
+  pointer-events: none;
+}
+
 h1 { font: 3.4rem/1.15 'Pinyon Script', cursive; }
 h2, h3 { font-family: Cinzel, serif; font-style: normal; font-weight: 400; text-transform: uppercase; letter-spacing: 4px; }
 h2 { color: var(--rosa); font-size: 1.8rem; }
@@ -180,7 +195,6 @@ main {
 @media (max-width: 460px) {
   main { margin: 12px; }
 }
-/* Marco antiguo dorado: recuadros */
 /* Marco antiguo dorado: recuadros */
 main .marco, main article {
   display: flex;
