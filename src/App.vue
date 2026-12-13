@@ -109,11 +109,8 @@ p { white-space: pre-line; max-width: 32ch; }
 .lineas { border-block: 1px solid var(--dorado); padding: 10px 18px ; }
 .silueta { width: 160px; aspect-ratio: 1; object-fit: cover; border: 4px double var(--texto); border-radius: 50%; }
 
-.marco, article {
-  width: 100%; display: grid; justify-items: center; gap: 14px; padding: 44px 24px;
-  border: 1px solid var(--dorado); outline: 1px solid var(--dorado); outline-offset: -9px;
-}
-article { background: #fffc; box-shadow: 0 12px 30px #5a32321a; }
+
+
 .icono { font-size: 3rem; }
 
 .boton {
@@ -170,4 +167,37 @@ main {
 @media (max-width: 460px) {
   main { margin: 12px; }
 }
+/* Marco antiguo dorado: recuadros */
+main .marco, main article {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+  width: 100%;
+  margin: 16px 0;
+  padding: 28px 8px;
+  border: 40px solid transparent;
+  border-image: url('/img/marcoNuevo.png') 80 / 40px stretch;
+  border-radius: 0;
+  outline: 0;
+  background: transparent;
+  box-shadow: none;
+  text-align: center;
+}
+main .marco > *, main article > * { margin: 0; max-width: 100%; }
+main article .icono:empty { display: none; }
+main .marco .icono-vestimenta, main article .icono-vestimenta { width: 110px; }
+main article .boton { margin-top: 12px; }
+
+/* Marco antiguo dorado: fotos */
+main .foto.foto {
+  border: 30px solid transparent;
+  border-image: url('/img/marcoNuevo.png') 80 / 30px stretch;
+  padding: 0;
+  background: transparent;
+  outline: 0;
+  box-shadow: none;
+}
+main .par .foto.foto { border-width: 20px; border-image-width: 20px; }
+main .par { gap: 14px; padding-inline: 0; }
 </style>

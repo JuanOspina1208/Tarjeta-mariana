@@ -41,7 +41,7 @@ export const c = {
     infancia: '/img/celsio-1.jpeg',
     par1: ['/img/celsio-17.jpeg', '/img/celsio-21.jpeg'],
     par2: ['/img/celsio-2.jpeg', '/img/celsio-3.jpeg'],
-    final: '/img/celsio-14.png',
+    final: '/img/Celsio final marco.jpeg',
   },
 
   fecha: '2027-01-23T19:30:00-05:00', // usada por el contador
