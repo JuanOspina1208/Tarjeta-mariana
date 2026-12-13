@@ -129,7 +129,7 @@ section > :not(.flor) { position: relative; z-index: 1; }
 
 h1 { font: 3.4rem/1.15 'Pinyon Script', cursive; }
 h2, h3 { font-family: Cinzel, serif; font-style: normal; font-weight: 400; text-transform: uppercase; letter-spacing: 4px; }
-h2 { color: var(--rosa); font-size: 1.8rem; }
+h2 { color: var(--rosa); font-size: 1.6rem; }
 h3 { font-size: 1.1rem; }
 p { white-space: pre-line; max-width: 32ch; }
 .rosa { color: var(--rosa); }
