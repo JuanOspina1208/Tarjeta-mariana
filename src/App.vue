@@ -106,7 +106,7 @@ h2 { color: var(--rosa); font-size: 1.8rem; }
 h3 { font-size: 1.1rem; }
 p { white-space: pre-line; max-width: 32ch; }
 .rosa { color: var(--rosa); }
-.lineas { border-block: 1px solid var(--dorado); padding: 10px 18px; }
+.lineas { border-block: 1px solid var(--dorado); padding: 10px 18px ; }
 .silueta { width: 160px; aspect-ratio: 1; object-fit: cover; border: 4px double var(--texto); border-radius: 50%; }
 
 .marco, article {

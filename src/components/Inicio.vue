@@ -23,7 +23,7 @@ const ocultar = (e) => (e.target.style.display = 'none')
     </div>
 
     <h2 class="nombre">{{ i.nombre }}</h2>
-    <p class="apellidos">{{ i.apellidos }} · {{ i.evento }}</p>
+    <p class="apellidos">{{ i.apellidos }}  {{ i.evento }}</p>
 
   </div>
 </template>
@@ -44,9 +44,10 @@ const ocultar = (e) => (e.target.style.display = 'none')
 }
 .carta { display: grid; gap: 22px; width: 100%; text-align: justify; }
 p { max-width: none; font: var(--t-texto)/1.55 'Fondamento', cursive; }
-.nombre {
-  margin-top: 16px; color: #5a2e35; text-transform: none; letter-spacing: 0;
+.nombre, .apellidos {
+  color: #5a2e35; text-transform: none; letter-spacing: 0;
   font: var(--t-nombre)/1.1 'Pinyon Script', cursive;
 }
-.apellidos { letter-spacing: 2px; text-transform: uppercase; }
+.nombre { margin-top: 16px; }
+.evento { letter-spacing: 4px; text-transform: uppercase; }
 </style>

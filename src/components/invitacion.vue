@@ -47,7 +47,7 @@ const ocultar = (e) => (e.target.style.display = 'none')
 .inv { gap: 16px; padding: 48px 24px 90px; font-family: 'Crimson Text', serif; font-style: normal; }
 p { max-width: none; font-size: 1rem; line-height: 1.4; }
 h1 { font-size: 2.7rem; }
-h3 { font-family: 'Crimson Text', serif; font-size: 1.15rem; letter-spacing: 1px; }
+h3 { font-size: 1.15rem; letter-spacing: 1px; }
 .silueta { width: 130px; }
 .lineas { width: 100%; font-size: 1.4rem; padding: 4px; }
 .ovalo {
