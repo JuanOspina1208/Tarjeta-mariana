@@ -34,11 +34,12 @@ const ocultar = (e) => (e.target.style.display = 'none')
     </section>
 
     <section>
-      <Foto :src="c.fotos.infancia" />
+      <img
+        src="/img/CollageCelsio.png"
+        alt="Fotos de Mariana"
+        style="display: block; width: 100%; height: auto"
+      />
       <p>{{ c.frase }}</p>
-      <div class="par inclinadas">
-        <Foto v-for="f in c.fotos.par1" :key="f" :src="f" />
-      </div>
     </section>
 
     <section>
@@ -66,8 +67,9 @@ const ocultar = (e) => (e.target.style.display = 'none')
     </section>
 
     <section>
-      <img class="icono-vestimenta" src="/img/imagenInvitacion.png" alt="Lluvia de sobres" />
-      <p>{{ c.regalo }}</p>
+      <Foto src="/img/celsio-1.jpeg" />
+  <img class="icono-vestimenta" src="/img/imagenInvitacion.png" alt="Lluvia de sobres" />
+  <p>{{ c.regalo }}</p>
       <h1 class="rosa">{{ c.regaloTipo }}</h1>
       <div class="par">
         <Foto v-for="f in c.fotos.par2" :key="f" :src="f" />
@@ -143,7 +145,7 @@ main .cuenta.cuenta { gap: 8px; }
 /* Acabado visual */
 body {
   min-height: 100vh;
-  background: radial-gradient(circle at 50% 20%, #7a4750, #f7f3f4 75%) fixed;
+  background: radial-gradient(circle at 50% 20%, #7a4750, #f5f3f7 75%) fixed;
 }
 main {
   margin: 24px auto;
@@ -200,4 +202,33 @@ main .foto.foto {
 }
 main .par .foto.foto { border-width: 20px; border-image-width: 20px; }
 main .par { gap: 14px; padding-inline: 0; }
+/* Marco floral con ramos en las esquinas */
+main {
+  position: relative;
+  padding-block: 60px;
+  border: 22px solid transparent;
+  border-image: url('/img/enredadera.png') 60 / 22px round;
+  border-radius: 0;
+  box-shadow: 0 30px 60px #0007;
+}
+main::before, main::after {
+  content: '';
+  position: absolute;
+  z-index: 2;
+  width: 240px;
+  height: 240px;
+  background: url('/img/esquinaRosas.png') center / contain no-repeat;
+  pointer-events: none;
+}
+main::before { top: 0; left: 0; }
+main::after { bottom: 0; right: 0; rotate: 180deg; }
+
+main section { padding-inline: 18px; }
+main .cuenta { width: 100%; }
+main .cuenta > div { min-width: 0; flex: 1; }
+
+@media (max-width: 460px) {
+  main { margin: 6px; border-width: 18px; border-image-width: 18px; }
+  main::before, main::after { width: 180px; height: 180px; }
+}
 </style>

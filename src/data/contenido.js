@@ -28,7 +28,7 @@ export const c = {
   },
 
   carta: {
-    titulo: 'Mis xv',
+    titulo: 'Mis XV',
     subtitulo: 'Quince primaveras han tejido con delicadeza la historia de una niña soñadora que hoy se transforma en una joven llena de luz. Entre recuerdos de risas inocentes y abrazos eternos, comienza una nueva etapa donde la ilusión y la esperanza marcan el rumbo de su camino. Esta noche no solo celebramos el paso del tiempo, sino el florecer de un corazón noble que está listo para brillar con gracia ante todos aquellos que han sido parte de su historia.',
     texto: '\n\nMariana celebra sus quince años.\n\nQueridos y distinguidos invitados:\nCon inmensa gratitud y de la mano de mis padres, Marcela Vincos Palacios y Jonh Fredy Ospina Gutiérrez, les extiendo esta invitación a la velada más esperada de la temporada.\n Gracias por honrarme con su presencia en este día tan significativo.',
     imagen: '/img/celsio-10.png',
@@ -40,8 +40,8 @@ export const c = {
   fotos: {
     infancia: '/img/celsio-1.jpeg',
     par1: ['/img/celsio-17.jpeg', '/img/celsio-21.jpeg'],
-    par2: ['/img/celsio-2.jpeg', '/img/celsio-3.jpeg'],
-    final: '/img/Celsio final marco.jpeg',
+    par2: ['/img/Celsio final marco.jpeg', '/img/celsio-3.jpeg'],
+    final: '/img/celsio-2.jpeg',
   },
 
   fecha: '2027-01-23T19:30:00-05:00', // usada por el contador
@@ -50,7 +50,7 @@ export const c = {
   lugares: [
     { titulo: 'Recepción', hora: '7:30 PM', sitio: 'Hotel Hábitat Campestre', mapa: 'https://maps.app.goo.gl/Aqqi5bmEACbjmrKL7?g_st=aw' },
   ],
-  vestimenta: 'Para estar a la altura de tan magnánimo evento, la anfitriona exige su más impecable gala en color negro absoluto, pues la noche pertenece a la elegancia oscura.',
+  vestimenta: 'Para estar a la altura de tan magnánimo evento, la anfitriona requiere su impecable gala en color negro absoluto, pues la noche pertenece a la elegancia oscura.',
   regalo: 'Su compañía es el tesoro más valioso de esta noche. Para quienes deseen sumarse con un obsequio que me acompañe en este nuevo comienzo, será bienvenido tanto un detalle pensado con cariño como un sobre que ayude a dar vida a mis próximos proyectos.',
   confirmar: {
     texto: 'Será un honor contar contigo.',
