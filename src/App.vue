@@ -201,7 +201,7 @@ main .marco, main article {
   flex-direction: column;
   align-items: center;
   gap: 24px;
-  width: 100%;
+  width: 110%;
   margin: 22px 0;
   padding: 40px 18px;
   border: 48px solid transparent;
