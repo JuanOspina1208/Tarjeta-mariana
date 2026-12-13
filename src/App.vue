@@ -68,18 +68,17 @@ const ocultar = (e) => (e.target.style.display = 'none')
 
     <section>
       <Foto src="/img/celsio-1.jpeg" />
-  <img class="icono-vestimenta" src="/img/imagenInvitacion.png" alt="Lluvia de sobres" />
-  <p>{{ c.regalo }}</p>
+      <img class="icono-vestimenta" src="/img/imagenInvitacion.png" alt="Lluvia de sobres" />
+      <p>{{ c.regalo }}</p>
       <h1 class="rosa">{{ c.regaloTipo }}</h1>
       <div class="par">
         <Foto v-for="f in c.fotos.par2" :key="f" :src="f" />
       </div>
     </section>
 
-
     <section>
       <img class="flor izq" :src="c.flores" alt="" @error="ocultar" />
-      <Foto :src="c.fotos.final" />
+      <Foto class="foto-final" :src="c.fotos.final" />
       <p>{{ c.confirmar.texto }}</p>
       <a class="boton" :href="c.confirmar.url" target="_blank" rel="noopener">Confirmar asistencia</a>
       <h1 class="rosa">{{ c.despedida }}</h1>
@@ -111,8 +110,6 @@ p { white-space: pre-line; max-width: 32ch; }
 .lineas { border-block: 1px solid var(--dorado); padding: 10px 18px ; }
 .silueta { width: 160px; aspect-ratio: 1; object-fit: cover; border: 4px double var(--texto); border-radius: 50%; }
 
-
-
 .icono { font-size: 3rem; }
 
 .boton {
@@ -122,10 +119,13 @@ p { white-space: pre-line; max-width: 32ch; }
 }
 .boton:hover { transform: translateY(-3px); }
 
-main .foto.foto { background: #fff; padding: 6px; border-width: 1px; box-shadow: 0 10px 24px #0002; outline: 1px solid var(--dorado); outline-offset: 7px; }
+main .foto.foto { background: #ffffff; padding: 6px; border-width: 1px; box-shadow: 0 10px 24px #0002; outline: 1px solid var(--dorado); outline-offset: 7px; }
 section > .foto { max-width: 280px; }
-.par { display: flex; gap: 22px; width: 100%; padding: 16px 6px; }
+section > .foto.foto-final { max-width: 100%; width: 100%; }
+
+.par { display: flex; gap: 10px; width: calc(100% + 24px); margin-inline: -12px; padding: 12px 0; }
 .par > * { flex: 1; min-width: 0; }
+.par img, .par .foto { width: 100%; }
 .inclinadas > :first-child { rotate: -7deg; }
 .inclinadas > :last-child { rotate: 7deg; }
 
