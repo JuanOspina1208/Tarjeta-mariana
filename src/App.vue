@@ -22,6 +22,7 @@ const ocultar = (e) => (e.target.style.display = 'none')
       <Foto v-if="c.carta.imagen" :src="c.carta.imagen" />
       <img class="flor izq" :src="c.inicio.imagen" alt="" @error="ocultar" />
       <img class="silueta" :src="c.silueta" alt="" @error="ocultar" />
+      <img class="abeja" src="/img/abeja transparente.png" alt="Abeja" @error="ocultar" />
       <h1>{{ c.carta.titulo }}</h1>
       <h3 class="lineas">{{ c.carta.subtitulo }}</h3>
       <p>{{ c.carta.texto }}</p>
@@ -34,11 +35,13 @@ const ocultar = (e) => (e.target.style.display = 'none')
     </section>
 
     <section>
+      <div class="marco">
       <img
-        src="/img/CollageCelsio.png"
+        src="/img/Recuadro.jpeg"
         alt="Fotos de Mariana"
         style="display: block; width: 100%; height: auto"
       />
+      </div>
       <p>{{ c.frase }}</p>
     </section>
 
@@ -100,7 +103,15 @@ main {
 section { position: relative; display: grid; grid-template-columns: minmax(0, 1fr); justify-items: center; gap: 20px; padding: 60px 30px; }
 section:not(:last-child)::after { content: '— ❦ —'; color: var(--dorado); margin-top: 16px; }
 section > :not(.flor) { position: relative; z-index: 1; }
-
+.abeja {
+  position: absolute;
+  top: -1220px;       /* Más cerca del borde superior de esa sección */
+  right: -120px;     /* Alineada hacia la derecha, a la altura de la flecha */
+  width: 68px;     /* Ajusta el tamaño a tu gusto */
+  height: auto;
+  pointer-events: none;
+  z-index: 2;
+}
 h1 { font: 3.4rem/1.15 'Pinyon Script', cursive; }
 h2, h3 { font-family: Cinzel, serif; font-style: normal; font-weight: 400; text-transform: uppercase; letter-spacing: 4px; }
 h2 { color: var(--rosa); font-size: 1.8rem; }
